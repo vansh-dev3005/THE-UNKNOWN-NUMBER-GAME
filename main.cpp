@@ -47,7 +47,7 @@ int main()
             attempts++;
             if (playerGuess == mysteryNumber)
             {
-                cout << "IMPOSSIBLE? APPARENTLY NOT!\n\n"
+                cout << "\nIMPOSSIBLE? APPARENTLY NOT!\n\n"
                      << "You cracked the code!\n"
 
                      << "The mystery number was \"" << mysteryNumber << "\".\n\n";
